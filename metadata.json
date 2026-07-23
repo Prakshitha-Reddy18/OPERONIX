@@ -1,0 +1,6 @@
+{
+  "name": "Operonix",
+  "description": "Operonix - Next-Gen Operations, Stock Guard & B2B Fulfillment Platform featuring Customer Operations, Inventory Management, Sales Challans, and Audit Logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
